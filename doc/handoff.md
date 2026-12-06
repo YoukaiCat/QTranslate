@@ -548,8 +548,6 @@ adds `doc/releases/0.13.0.md` and updates both READMEs, this handoff and the roa
 - README: Main features before the screenshots; exact file names must be links; keep the style brief.
 - Do not list `SHA256SUMS.txt` and other checksum files in README/Downloads; keep the file itself in
   the release assets for those who need the hashes.
-- Commit with `YoukaiCat <1074478+youkaicat@users.noreply.github.com>`; the project-local
-  `user.email` is set to it. Never use a work address in commits or tags.
 
 ## Known manual gaps
 
